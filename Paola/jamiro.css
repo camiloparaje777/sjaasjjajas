@@ -1,0 +1,66 @@
+.inicio{
+    display: flex;
+    flex-direction: column;
+    align-content: space-between;
+    justify-content: center;
+    align-items: flex-start;
+    position: absolute;
+    top: 200px;
+    left: 700px;
+    box-shadow: 0px 5px 0px rgb(34, 9, 255);
+
+    
+
+}
+body{
+    background-image: url(jamiroquai-1502194589.95-632x395.jpg);
+   background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+h1{
+    color: white;
+      font-family: "Bungee Spice", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+p{
+    color: white;
+      font-family: "Bungee Spice", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.playlist{
+    display: flex;
+    position: absolute;
+    top: 700px;
+    background-color: rgb(0, 9, 48);
+    width: 1300px;
+    background: linear-gradient(to right, #bd1919ec 2%, #c40938e8 10%, #100133 50%, #3a0ca5 120%);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.cannet{
+    width:400px;
+    position:relative;
+    left:40px;
+    border-radius: 10%;
+}
+.virtual{
+    width:400px;
+    position:relative;
+    left:40px;
+    border-radius: 10%;
+}
+
+.barra{
+    background-color: #13003f;
+    height: 50px;
+    position: absolute;
+    top: 20px;
+}
+.trave{
+    display: flex;
+}
